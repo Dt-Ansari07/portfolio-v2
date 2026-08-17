@@ -1,7 +1,7 @@
 import { Mail, Phone, MapPin } from "lucide-react";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { Reveal } from "@/components/ui/Reveal";
-import { ContactForm } from "@/components/sections/ContactForm";
+// import { ContactForm } from "@/components/sections/ContactForm";
 import { profile } from "@/content/profile";
 
 export function Contact() {
@@ -38,9 +38,9 @@ export function Contact() {
             </p>
           </Reveal>
 
-          <Reveal delayMs={80}>
+          {/* <Reveal delayMs={80}>
             <ContactForm />
-          </Reveal>
+          </Reveal> */}
         </div>
       </div>
     </section>
