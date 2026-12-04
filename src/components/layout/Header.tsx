@@ -21,11 +21,11 @@ export function Header() {
   const [open, setOpen] = useState(false);
 
   return (
-    <header className="border-line bg-paper-0/90 sticky top-0 z-40 border-b backdrop-blur">
-      <div className="mx-auto flex max-w-5xl items-center justify-between px-6 py-4">
+    <header className="border-line bg-bg/90 sticky top-0 z-40 border-b backdrop-blur">
+      <div className="mx-auto flex max-w-6xl items-center justify-between px-6 py-4">
         <a
           href="#top"
-          className="text-ink-strong font-mono text-sm font-semibold tracking-tight"
+          className="text-fg-strong font-mono text-sm font-semibold tracking-tight"
         >
           {profile.name}
         </a>
@@ -35,7 +35,7 @@ export function Header() {
             <a
               key={item.href}
               href={item.href}
-              className="text-ink-muted hover:text-gold text-sm transition-colors"
+              className="text-fg-muted hover:text-accent text-sm transition-colors"
             >
               {item.label}
             </a>
@@ -45,7 +45,7 @@ export function Header() {
         <div className="hidden items-center gap-3 md:flex">
           <a
             href={profile.links.resumePdf}
-            className="border-line text-ink hover:border-gold hover:text-gold rounded-md border px-4 py-2 text-sm transition-colors"
+            className="border-line text-fg hover:border-accent hover:text-accent rounded-md border px-4 py-2 text-sm transition-colors"
             download
           >
             Resume
@@ -59,7 +59,7 @@ export function Header() {
             aria-expanded={open}
             aria-controls="mobile-nav"
             aria-label={open ? "Close menu" : "Open menu"}
-            className="border-line text-ink inline-flex h-9 w-9 items-center justify-center rounded-md border"
+            className="border-line text-fg inline-flex h-9 w-9 items-center justify-center rounded-md border"
           >
             {open ? <X className="h-4 w-4" /> : <Menu className="h-4 w-4" />}
           </button>
@@ -70,7 +70,7 @@ export function Header() {
         <nav
           id="mobile-nav"
           aria-label="Mobile"
-          className="border-line bg-paper-0 border-t px-6 py-4 md:hidden"
+          className="border-line bg-bg border-t px-6 py-4 md:hidden"
         >
           <ul className="flex flex-col gap-4">
             {navItems.map((item) => (
@@ -78,7 +78,7 @@ export function Header() {
                 <a
                   href={item.href}
                   onClick={() => setOpen(false)}
-                  className="text-ink hover:text-gold block text-base"
+                  className="text-fg hover:text-accent block text-base"
                 >
                   {item.label}
                 </a>
@@ -88,7 +88,7 @@ export function Header() {
               <a
                 href={profile.links.resumePdf}
                 download
-                className="text-ink hover:text-gold block text-base"
+                className="text-fg hover:text-accent block text-base"
               >
                 Download resume
               </a>

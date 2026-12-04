@@ -1,24 +1,18 @@
 type SectionHeadingProps = {
-  cellRef: string;
+  /** Short mono label above the title, e.g. "01 / About". */
+  eyebrow: string;
   title: string;
   description?: string;
 };
 
-/**
- * Every section is labelled with a spreadsheet-style cell reference (A1, B1...)
- * instead of a decorative "01 / 02 / 03" counter -- see design rationale in
- * README "Design system" section.
- */
-export function SectionHeading({ cellRef, title, description }: SectionHeadingProps) {
+export function SectionHeading({ eyebrow, title, description }: SectionHeadingProps) {
   return (
-    <div className="mb-10 max-w-2xl">
-      <p aria-hidden="true" className="text-gold mb-3 font-mono text-xs tracking-widest">
-        {cellRef}
+    <div className="mb-12 max-w-2xl">
+      <p aria-hidden="true" className="text-accent mb-4 font-mono text-xs tracking-widest uppercase">
+        {eyebrow}
       </p>
-      <h2 className="text-ink-strong text-2xl font-semibold tracking-tight sm:text-3xl">
-        {title}
-      </h2>
-      {description ? <p className="text-ink-muted mt-3">{description}</p> : null}
+      <h2 className="text-fg-strong text-3xl font-semibold sm:text-5xl">{title}</h2>
+      {description ? <p className="text-fg-muted mt-4 text-lg">{description}</p> : null}
     </div>
   );
 }

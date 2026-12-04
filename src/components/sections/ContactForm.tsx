@@ -53,7 +53,7 @@ export function ContactForm() {
     return (
       <div
         role="status"
-        className="border-teal bg-teal-soft text-teal flex items-start gap-3 border p-5"
+        className="border-accent bg-accent-soft text-accent flex items-start gap-3 border p-5"
       >
         <CheckCircle2 className="mt-0.5 h-5 w-5 shrink-0" aria-hidden="true" />
         <p>
@@ -78,7 +78,7 @@ export function ContactForm() {
       </div>
 
       <div>
-        <label htmlFor="name" className="text-ink mb-1.5 block text-sm font-medium">
+        <label htmlFor="name" className="text-fg mb-1.5 block text-sm font-medium">
           Name
         </label>
         <input
@@ -87,18 +87,18 @@ export function ContactForm() {
           autoComplete="name"
           aria-invalid={!!errors.name}
           aria-describedby={errors.name ? "name-error" : undefined}
-          className="border-line bg-paper-1 text-ink focus:border-gold w-full border px-3.5 py-2.5 transition-colors outline-none"
+          className="border-line bg-surface text-fg focus:border-accent w-full border px-3.5 py-2.5 transition-colors outline-none"
           {...register("name")}
         />
         {errors.name ? (
-          <p id="name-error" role="alert" className="text-red-flag mt-1.5 text-sm">
+          <p id="name-error" role="alert" className="text-danger mt-1.5 text-sm">
             {errors.name.message}
           </p>
         ) : null}
       </div>
 
       <div>
-        <label htmlFor="email" className="text-ink mb-1.5 block text-sm font-medium">
+        <label htmlFor="email" className="text-fg mb-1.5 block text-sm font-medium">
           Email
         </label>
         <input
@@ -107,18 +107,18 @@ export function ContactForm() {
           autoComplete="email"
           aria-invalid={!!errors.email}
           aria-describedby={errors.email ? "email-error" : undefined}
-          className="border-line bg-paper-1 text-ink focus:border-gold w-full border px-3.5 py-2.5 transition-colors outline-none"
+          className="border-line bg-surface text-fg focus:border-accent w-full border px-3.5 py-2.5 transition-colors outline-none"
           {...register("email")}
         />
         {errors.email ? (
-          <p id="email-error" role="alert" className="text-red-flag mt-1.5 text-sm">
+          <p id="email-error" role="alert" className="text-danger mt-1.5 text-sm">
             {errors.email.message}
           </p>
         ) : null}
       </div>
 
       <div>
-        <label htmlFor="message" className="text-ink mb-1.5 block text-sm font-medium">
+        <label htmlFor="message" className="text-fg mb-1.5 block text-sm font-medium">
           Message
         </label>
         <textarea
@@ -126,11 +126,11 @@ export function ContactForm() {
           rows={5}
           aria-invalid={!!errors.message}
           aria-describedby={errors.message ? "message-error" : undefined}
-          className="border-line bg-paper-1 text-ink focus:border-gold w-full resize-y border px-3.5 py-2.5 transition-colors outline-none"
+          className="border-line bg-surface text-fg focus:border-accent w-full resize-y border px-3.5 py-2.5 transition-colors outline-none"
           {...register("message")}
         />
         {errors.message ? (
-          <p id="message-error" role="alert" className="text-red-flag mt-1.5 text-sm">
+          <p id="message-error" role="alert" className="text-danger mt-1.5 text-sm">
             {errors.message.message}
           </p>
         ) : null}
@@ -139,7 +139,7 @@ export function ContactForm() {
       {state === "error" && errorMessage ? (
         <div
           role="alert"
-          className="border-red-flag bg-red-flag/10 text-red-flag flex items-start gap-3 border p-4"
+          className="border-danger bg-danger/10 text-danger flex items-start gap-3 border p-4"
         >
           <AlertCircle className="mt-0.5 h-5 w-5 shrink-0" aria-hidden="true" />
           <p className="text-sm">{errorMessage}</p>

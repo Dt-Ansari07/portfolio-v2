@@ -1,16 +1,16 @@
 import { Mail, Phone, MapPin } from "lucide-react";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { Reveal } from "@/components/ui/Reveal";
-// import { ContactForm } from "@/components/sections/ContactForm";
+// import { ContactForm } from "@/components/sections/ContactForm"; // re-enabled in Stage 6
 import { profile } from "@/content/profile";
 
 export function Contact() {
   return (
-    <section id="contact" className="bg-paper-1">
-      <div className="mx-auto max-w-5xl px-6 py-20">
+    <section id="contact" className="border-line bg-surface/40 border-t">
+      <div className="mx-auto max-w-6xl px-6 py-24">
         <Reveal>
           <SectionHeading
-            cellRef="F2 -- CONTACT"
+            eyebrow="06 / Contact"
             title="Let's talk"
             description="Open to MIS, reporting, and junior data analyst roles. The fastest way to reach me is email."
           />
@@ -20,20 +20,20 @@ export function Contact() {
           <Reveal className="space-y-5">
             <a
               href={`mailto:${profile.email}`}
-              className="text-ink hover:text-gold flex items-center gap-3 transition-colors"
+              className="text-fg hover:text-accent flex items-center gap-3 text-lg transition-colors"
             >
-              <Mail className="text-gold h-4 w-4 shrink-0" aria-hidden="true" />
+              <Mail className="text-accent h-4 w-4 shrink-0" aria-hidden="true" />
               {profile.email}
             </a>
             <a
               href={`tel:${profile.phoneDisplay.replace(/\s/g, "")}`}
-              className="text-ink hover:text-gold flex items-center gap-3 transition-colors"
+              className="text-fg hover:text-accent flex items-center gap-3 text-lg transition-colors"
             >
-              <Phone className="text-gold h-4 w-4 shrink-0" aria-hidden="true" />
+              <Phone className="text-accent h-4 w-4 shrink-0" aria-hidden="true" />
               {profile.phoneDisplay}
             </a>
-            <p className="text-ink-muted flex items-center gap-3">
-              <MapPin className="text-gold h-4 w-4 shrink-0" aria-hidden="true" />
+            <p className="text-fg-muted flex items-center gap-3 text-lg">
+              <MapPin className="text-accent h-4 w-4 shrink-0" aria-hidden="true" />
               {profile.location}
             </p>
           </Reveal>

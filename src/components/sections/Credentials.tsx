@@ -3,33 +3,31 @@ import { Reveal } from "@/components/ui/Reveal";
 import { Badge } from "@/components/ui/Badge";
 import { education, certifications } from "@/content/experience";
 
-/** Fixes audit Section 2: education and certifications were absent from the old site. */
 export function Credentials() {
   return (
-    <section id="credentials" className="border-line border-b">
-      <div className="mx-auto max-w-5xl px-6 py-20">
+    <section id="credentials" className="border-line border-t">
+      <div className="mx-auto max-w-6xl px-6 py-24">
         <Reveal>
-          <SectionHeading
-            cellRef="E2 -- CREDENTIALS"
-            title="Education & Certifications"
-          />
+          <SectionHeading eyebrow="05 / Credentials" title="Education & Certifications" />
         </Reveal>
 
-        <div className="grid grid-cols-1 gap-10 md:grid-cols-2">
+        <div className="grid grid-cols-1 gap-12 md:grid-cols-2">
           <Reveal>
-            <h3 className="text-ink-muted mb-4 font-mono text-xs tracking-widest uppercase">
+            <h3 className="text-fg-muted mb-5 font-mono text-xs tracking-widest uppercase">
               Education
             </h3>
             <ul className="space-y-6">
               {education.map((entry) => (
-                <li key={entry.institution} className="border-line border-t pt-4">
-                  <p className="text-ink-muted font-mono text-xs">{entry.period}</p>
-                  <p className="text-ink-strong mt-1 font-semibold">{entry.credential}</p>
-                  <p className="text-ink-muted text-sm">
+                <li key={entry.institution} className="border-line border-t pt-5">
+                  <p className="text-accent font-mono text-xs">{entry.period}</p>
+                  <p className="text-fg-strong mt-1 text-lg font-semibold">
+                    {entry.credential}
+                  </p>
+                  <p className="text-fg-muted text-sm">
                     {entry.institution} &middot; {entry.location}
                   </p>
                   {entry.detail ? (
-                    <p className="text-ink mt-2 text-sm">{entry.detail}</p>
+                    <p className="text-fg mt-2 text-sm">{entry.detail}</p>
                   ) : null}
                 </li>
               ))}
@@ -37,13 +35,13 @@ export function Credentials() {
           </Reveal>
 
           <Reveal delayMs={80}>
-            <h3 className="text-ink-muted mb-4 font-mono text-xs tracking-widest uppercase">
+            <h3 className="text-fg-muted mb-5 font-mono text-xs tracking-widest uppercase">
               Certifications
             </h3>
             <ul className="flex flex-wrap gap-2">
               {certifications.map((cert) => (
                 <li key={cert}>
-                  <Badge className="py-1.5">{cert}</Badge>
+                  <Badge className="py-2">{cert}</Badge>
                 </li>
               ))}
             </ul>

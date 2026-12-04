@@ -4,11 +4,6 @@
   Design system: "Cinematic Cyan"
   Dark-only. Near-black charcoal surfaces, a single electric-cyan accent,
   hairline borders and editorial display type.
-
-  Stage 1 note: the legacy token names (paper-*, ink-*, gold, teal, red-flag)
-  are kept as aliases of the new palette so existing components keep working
-  while sections are rebuilt in later stages. Remove the aliases once no
-  component references them.
 */
 
 :root {
@@ -51,19 +46,6 @@
   --color-accent: var(--accent);
   --color-accent-soft: var(--accent-soft);
   --color-danger: var(--danger);
-
-  /* Legacy aliases -- see note above. */
-  --color-paper-0: var(--bg);
-  --color-paper-1: var(--surface);
-  --color-paper-2: var(--surface-2);
-  --color-ink-strong: var(--fg-strong);
-  --color-ink: var(--fg);
-  --color-ink-muted: var(--fg-muted);
-  --color-gold: var(--accent);
-  --color-gold-soft: var(--accent-soft);
-  --color-teal: var(--accent);
-  --color-teal-soft: var(--accent-soft);
-  --color-red-flag: var(--danger);
 
   --font-display: var(--font-space-grotesk), "IBM Plex Sans", ui-sans-serif, system-ui,
     sans-serif;
@@ -161,10 +143,21 @@ h3 {
   }
 }
 
-/* Faint cyan grid backdrop. Interim hero background until the 3D scene lands. */
-.ledger-grid {
+/* Faint cyan grid backdrop, fading out toward the edges. */
+.hero-grid {
   background-image:
     linear-gradient(to right, rgba(0, 229, 255, 0.06) 1px, transparent 1px),
     linear-gradient(to bottom, rgba(0, 229, 255, 0.06) 1px, transparent 1px);
   background-size: 64px 64px;
+  mask-image: radial-gradient(ellipse 70% 60% at 50% 40%, #000 30%, transparent 100%);
+}
+
+/* Soft cyan glow behind the hero; the 3D scene will sit on top of it. */
+.hero-glow {
+  background: radial-gradient(
+    ellipse 50% 50% at 75% 40%,
+    var(--accent-glow),
+    transparent 70%
+  );
+  opacity: 0.35;
 }
