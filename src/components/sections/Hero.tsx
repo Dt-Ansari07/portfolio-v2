@@ -15,12 +15,13 @@ export function Hero() {
       </div>
 
       <div className="mx-auto flex min-h-[calc(100svh-4rem)] max-w-6xl flex-col justify-center px-6 py-20">
-        <p className="fade-up text-accent mb-6 font-mono text-xs tracking-widest uppercase">
+        {/* The eyebrow and h1 are the LCP candidates, so they are visible from
+            first paint; only the supporting content below fades in. */}
+        <p className="text-accent mb-6 font-mono text-xs tracking-widest uppercase">
           Data Analyst + Developer &middot; {profile.location}
         </p>
         <h1
-          className="fade-up text-fg-strong max-w-4xl text-5xl leading-[1.02] font-semibold sm:text-7xl lg:text-8xl"
-          style={{ animationDelay: "80ms" }}
+          className="text-fg-strong max-w-4xl text-5xl leading-[1.02] font-semibold sm:text-7xl lg:text-8xl"
         >
           {profile.name}
         </h1>

@@ -60,13 +60,44 @@ export function HeroVisual() {
       (navigator.hardwareConcurrency ?? 8) <= 2 ||
       ((navigator as Navigator & { deviceMemory?: number }).deviceMemory ?? 8) <= 2;
 
+    let idleId: number | undefined;
+    let timerId: ReturnType<typeof setTimeout> | undefined;
+
+    const cancelPending = () => {
+      window.removeEventListener("load", scheduleScene);
+      if (idleId !== undefined) window.cancelIdleCallback?.(idleId);
+      if (timerId !== undefined) clearTimeout(timerId);
+      idleId = timerId = undefined;
+    };
+
+    // Download and start three.js only after the page has loaded and the main
+    // thread is idle, so it cannot compete with first paint or interactivity.
+    const startScene = () => setMode("scene");
+    const scheduleScene = () => {
+      if ("requestIdleCallback" in window) {
+        idleId = window.requestIdleCallback(startScene, { timeout: 2500 });
+      } else {
+        timerId = setTimeout(startScene, 1200);
+      }
+    };
+
     const decide = () => {
+      cancelPending();
       setSmall(window.matchMedia("(max-width: 767px)").matches);
-      setMode(!reduced.matches && !lowPower && hasWebGL() ? "scene" : "poster");
+      if (reduced.matches || lowPower || !hasWebGL()) {
+        setMode("poster");
+      } else if (document.readyState === "complete") {
+        scheduleScene();
+      } else {
+        window.addEventListener("load", scheduleScene, { once: true });
+      }
     };
     decide();
     reduced.addEventListener("change", decide);
-    return () => reduced.removeEventListener("change", decide);
+    return () => {
+      cancelPending();
+      reduced.removeEventListener("change", decide);
+    };
   }, []);
 
   useEffect(() => {

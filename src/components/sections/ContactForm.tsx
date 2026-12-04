@@ -87,7 +87,7 @@ export function ContactForm() {
           autoComplete="name"
           aria-invalid={!!errors.name}
           aria-describedby={errors.name ? "name-error" : undefined}
-          className="border-line bg-surface text-fg focus:border-accent w-full border px-3.5 py-2.5 transition-colors outline-none"
+          className="border-fg-muted/70 bg-surface text-fg focus:border-accent w-full border px-3.5 py-2.5 transition-colors outline-none"
           {...register("name")}
         />
         {errors.name ? (
@@ -107,7 +107,7 @@ export function ContactForm() {
           autoComplete="email"
           aria-invalid={!!errors.email}
           aria-describedby={errors.email ? "email-error" : undefined}
-          className="border-line bg-surface text-fg focus:border-accent w-full border px-3.5 py-2.5 transition-colors outline-none"
+          className="border-fg-muted/70 bg-surface text-fg focus:border-accent w-full border px-3.5 py-2.5 transition-colors outline-none"
           {...register("email")}
         />
         {errors.email ? (
@@ -126,7 +126,7 @@ export function ContactForm() {
           rows={5}
           aria-invalid={!!errors.message}
           aria-describedby={errors.message ? "message-error" : undefined}
-          className="border-line bg-surface text-fg focus:border-accent w-full resize-y border px-3.5 py-2.5 transition-colors outline-none"
+          className="border-fg-muted/70 bg-surface text-fg focus:border-accent w-full resize-y border px-3.5 py-2.5 transition-colors outline-none"
           {...register("message")}
         />
         {errors.message ? (
