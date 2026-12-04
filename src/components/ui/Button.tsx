@@ -5,7 +5,7 @@ const base =
   "inline-flex items-center justify-center gap-2 rounded-md px-5 py-2.5 text-sm font-medium transition-colors focus-visible:outline-2 focus-visible:outline-gold disabled:opacity-50 disabled:pointer-events-none";
 
 const variants = {
-  primary: "bg-ink-strong text-paper-0 hover:bg-gold hover:text-ink-strong",
+  primary: "bg-accent text-bg hover:bg-fg-strong",
   secondary: "border border-line text-ink hover:border-gold hover:text-gold",
 } as const;
 

@@ -2,7 +2,6 @@
 
 import { useState } from "react";
 import { Menu, X } from "lucide-react";
-import { ThemeToggle } from "@/components/ui/ThemeToggle";
 import { profile } from "@/content/profile";
 
 const navItems = [
@@ -44,7 +43,6 @@ export function Header() {
         </nav>
 
         <div className="hidden items-center gap-3 md:flex">
-          <ThemeToggle />
           <a
             href={profile.links.resumePdf}
             className="border-line text-ink hover:border-gold hover:text-gold rounded-md border px-4 py-2 text-sm transition-colors"
@@ -55,7 +53,6 @@ export function Header() {
         </div>
 
         <div className="flex items-center gap-2 md:hidden">
-          <ThemeToggle />
           <button
             type="button"
             onClick={() => setOpen((v) => !v)}
