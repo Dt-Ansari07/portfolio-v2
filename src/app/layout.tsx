@@ -32,6 +32,7 @@ export const metadata: Metadata = {
     "Zulfiqar Ansari",
     "MIS Executive",
     "Data Analyst",
+    "Developer",
     "Excel automation",
     "Python data analysis",
     "SQL reporting",
@@ -45,13 +46,13 @@ export const metadata: Metadata = {
     title: siteConfig.name,
     description: siteConfig.description,
     siteName: siteConfig.name,
-    images: [{ url: siteConfig.ogImage, width: 1200, height: 630 }],
+    // Image comes from the opengraph-image.tsx file convention.
   },
   twitter: {
     card: "summary_large_image",
     title: siteConfig.name,
     description: siteConfig.description,
-    images: [siteConfig.ogImage],
+    // Image comes from the twitter-image.tsx file convention.
   },
   icons: {
     icon: "/favicon.ico",

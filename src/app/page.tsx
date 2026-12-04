@@ -8,7 +8,7 @@ import { Credentials } from "@/components/sections/Credentials";
 import { Contact } from "@/components/sections/Contact";
 
 export const metadata: Metadata = {
-  title: "Zulfiqar Ansari -- MIS Executive & Junior Data Analyst",
+  title: "Zulfiqar Ansari -- Data Analyst & Developer",
 };
 
 export default function HomePage() {
