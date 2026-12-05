@@ -6,9 +6,9 @@ export const profile = {
   name: "Zulfiqar Ansari",
   title: "MIS Executive | Data Analyst | Reporting Automation",
   tagline:
-    "MIS Executive with 1+ year of experience in operational reporting, data management and reporting automation at GoMechanic. I work with Advanced Excel, Python, SQL fundamentals and Tableau to automate recurring reports, improve data quality and support operational decision-making.",
+    "I automate recurring reports, improve data quality and support operational decision-making with Advanced Excel, Python, SQL fundamentals and Tableau.",
   taglineSecondary:
-    "I also have hands-on web development experience with HTML, CSS and Laravel, and I am currently pursuing an MBA in Financial Management from IGNOU.",
+    "I also build for the web: hands-on experience with HTML, CSS and Laravel.",
   location: "New Delhi, India",
   email: "zulfiqarhussain7777@gmail.com",
   phoneDisplay: "+91 88825 04013",
