@@ -5,61 +5,44 @@ export type Project = {
   summary: string;
   bullets: string[];
   stack: string[];
-  repoUrl: string;
-  featured?: boolean;
 };
 
 /**
- * Every project below is pulled directly from the resume (Section 10 of the
- * audit: "Project Review"). The two projects the old site invented --
- * "Sales Dashboard" and "Customer Churn Prediction" -- are intentionally
- * absent; they had no resume backing and both linked to dead anchors.
- *
- * NOTE: repoUrl values are placeholders pointing at the GitHub profile.
- * Replace each with the real per-project repository URL before deploying --
- * see README "Content checklist" for the exact fields to update.
+ * Projects are taken from the CV only. No repository or demo links are shown:
+ * neither project has a verified public URL. Add an optional `repoUrl` here
+ * (and render it in Projects.tsx) once a real repository exists.
  */
 export const projects: Project[] = [
   {
-    slug: "automobile-price-prediction",
-    title: "Automobile Price Prediction & Predictive Modeling",
-    category: "Python & Machine Learning -- Independent Project",
+    slug: "attendance-automation",
+    title: "Employee Attendance & Workforce Management Automation",
+    category: "Excel Automation · GoMechanic",
     summary:
-      "Regression modeling to identify which vehicle attributes drive price, from raw dataset to evaluated model.",
+      "An end-to-end attendance workflow in Power Query that combines daily attendance exports, employee master data, leave registers and weekly-off overrides.",
     bullets: [
-      "Analyzed automobile datasets containing multiple vehicle attributes to identify factors affecting vehicle prices.",
-      "Performed data cleaning, feature preparation, and exploratory analysis using Python and Pandas.",
-      "Built and evaluated regression models for price prediction.",
-      "Created visualizations to communicate trends and model findings.",
+      "Automated Present, Absent, Leave, Week Off and LOP classification using rule-based formulas and validation logic.",
+      "Flagged late arrivals and attendance discrepancies, supporting workforce compliance monitoring and audit readiness across 150+ employees.",
+      "Generated dashboard-ready datasets for manpower planning and KPI tracking.",
+      "Reduced month-end attendance disputes and rework by 40–45%.",
     ],
-    stack: ["Python", "Pandas", "NumPy", "Matplotlib", "Scikit-learn"],
-    repoUrl: "https://github.com/Dt-Ansari07",
-    featured: true,
+    stack: [
+      "Advanced Excel",
+      "Power Query",
+      "XLOOKUP",
+      "Structured Tables",
+      "Rule-Based Validation",
+    ],
   },
   {
-    slug: "netflix-distribution-analysis",
-    title: "Netflix Distribution & Content Analysis Dashboard",
-    category: "Exploratory Data Analysis -- Independent Project",
+    slug: "netflix-eda",
+    title: "Netflix Content Distribution & EDA",
+    category: "Exploratory Data Analysis · Dec 2025",
     summary:
-      "Mined historical catalog data to surface regional and genre trends across Netflix's content library.",
+      "Analysis of Netflix content distribution by genre, country, release year and ratings.",
     bullets: [
-      "Mined historical catalog streaming data using Pandas to extract trends across regional classification, content distribution schedules, and genre evolution.",
-      "Designed visual heatmaps and category matrices via Seaborn to surface localized media insights.",
+      "Engineered features and analysed content distribution to surface trends and streaming insights.",
+      "Designed visual heatmaps and category matrices with Seaborn to uncover localized media patterns across 190+ countries.",
     ],
-    stack: ["Python", "Pandas", "Seaborn", "Matplotlib"],
-    repoUrl: "https://github.com/Dt-Ansari07",
-    featured: true,
-  },
-  {
-    slug: "swiggy-marketplace-analytics",
-    title: "Swiggy Restaurant Marketplace Analytics",
-    category: "Data Aggregation & Analysis -- Independent Project",
-    summary:
-      "Aggregated multi-region restaurant data to map pricing strategy against local consumption behavior.",
-    bullets: [
-      "Aggregated multi-region cuisine profiles to outline optimal localized pricing strategies and consumer consumption behavior trends.",
-    ],
-    stack: ["Python", "Pandas", "EDA"],
-    repoUrl: "https://github.com/Dt-Ansari07",
+    stack: ["Python", "Pandas", "NumPy", "Seaborn", "Matplotlib", "WordCloud", "EDA"],
   },
 ];

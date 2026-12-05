@@ -1,6 +1,5 @@
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { Reveal } from "@/components/ui/Reveal";
-import { Badge } from "@/components/ui/Badge";
 import { education, certifications } from "@/content/experience";
 
 export function Credentials() {
@@ -38,10 +37,13 @@ export function Credentials() {
             <h3 className="text-fg-muted mb-5 font-mono text-xs tracking-widest uppercase">
               Certifications
             </h3>
-            <ul className="flex flex-wrap gap-2">
+            <ul className="space-y-6">
               {certifications.map((cert) => (
-                <li key={cert}>
-                  <Badge className="py-2">{cert}</Badge>
+                <li key={cert.name} className="border-line border-t pt-5">
+                  <p className="text-accent font-mono text-xs">{cert.period}</p>
+                  <p className="text-fg-strong mt-1 text-lg font-semibold">{cert.name}</p>
+                  <p className="text-fg-muted text-sm">{cert.issuer}</p>
+                  <p className="text-fg mt-2 text-sm">{cert.detail}</p>
                 </li>
               ))}
             </ul>

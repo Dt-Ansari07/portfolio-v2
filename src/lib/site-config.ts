@@ -1,6 +1,6 @@
 export const siteConfig = {
-  name: "Zulfiqar Ansari | Data Analyst & Developer",
+  name: "Zulfiqar Ansari | MIS Executive & Data Analyst",
   url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://example.com",
   description:
-    "Portfolio of Zulfiqar Ansari, an MIS Executive and junior data analyst with web development experience, specializing in Excel automation, Python (Pandas/NumPy) reporting, and SQL-driven business insight.",
+    "Zulfiqar Ansari is an MIS Executive and junior data analyst with 1+ year of experience in operational reporting, Advanced Excel and Python automation, KPI reporting and data cleaning, plus hands-on Laravel web development.",
 } as const;

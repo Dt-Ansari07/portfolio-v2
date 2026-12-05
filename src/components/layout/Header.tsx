@@ -7,8 +7,9 @@ import { profile } from "@/content/profile";
 const navItems = [
   { href: "#about", label: "About" },
   { href: "#experience", label: "Experience" },
-  { href: "#skills", label: "Skills" },
   { href: "#projects", label: "Projects" },
+  { href: "#skills", label: "Skills" },
+  { href: "#credentials", label: "Education" },
   { href: "#contact", label: "Contact" },
 ];
 

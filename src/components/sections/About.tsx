@@ -6,7 +6,7 @@ import { experience, education } from "@/content/experience";
 /** The fact list is derived from existing content, so it cannot drift from the CV. */
 export function About() {
   const [current, previous] = experience;
-  const inProgress = education.find((e) => e.period === "In Progress");
+  const inProgress = education.find((e) => e.period === "Pursuing");
 
   const facts = [
     { label: "Currently", value: `${current.role}, ${current.company}` },

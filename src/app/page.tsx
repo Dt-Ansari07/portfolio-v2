@@ -8,7 +8,7 @@ import { Credentials } from "@/components/sections/Credentials";
 import { Contact } from "@/components/sections/Contact";
 
 export const metadata: Metadata = {
-  title: "Zulfiqar Ansari -- Data Analyst & Developer",
+  title: "Zulfiqar Ansari -- MIS Executive & Data Analyst",
 };
 
 export default function HomePage() {
@@ -17,8 +17,8 @@ export default function HomePage() {
       <Hero />
       <About />
       <Experience />
-      <Skills />
       <Projects />
+      <Skills />
       <Credentials />
       <Contact />
     </>

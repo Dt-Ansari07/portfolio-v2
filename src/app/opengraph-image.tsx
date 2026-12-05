@@ -1,7 +1,7 @@
 import { ImageResponse } from "next/og";
 import { profile } from "@/content/profile";
 
-export const alt = `${profile.name} -- Data Analyst & Developer`;
+export const alt = `${profile.name} -- MIS Executive & Data Analyst`;
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
@@ -32,7 +32,7 @@ export default function OpenGraphImage() {
             textTransform: "uppercase",
           }}
         >
-          Data Analyst + Developer
+          MIS Executive + Data Analyst
         </div>
         <div style={{ display: "flex", fontSize: 108, fontWeight: 700, marginTop: 28 }}>
           {profile.name}

@@ -18,7 +18,7 @@ export function Hero() {
         {/* The eyebrow and h1 are the LCP candidates, so they are visible from
             first paint; only the supporting content below fades in. */}
         <p className="text-accent mb-6 font-mono text-xs tracking-widest uppercase">
-          Data Analyst + Developer &middot; {profile.location}
+          MIS Executive &middot; Data Analyst &middot; {profile.location}
         </p>
         <h1
           className="text-fg-strong max-w-4xl text-5xl leading-[1.02] font-semibold sm:text-7xl lg:text-8xl"
@@ -32,10 +32,16 @@ export function Hero() {
           {profile.title}
         </p>
         <p
-          className="fade-up text-fg mt-6 max-w-xl text-base sm:text-lg"
+          className="fade-up text-fg mt-6 max-w-2xl text-base sm:text-lg"
           style={{ animationDelay: "200ms" }}
         >
           {profile.tagline}
+        </p>
+        <p
+          className="fade-up text-fg-muted mt-4 max-w-2xl text-sm sm:text-base"
+          style={{ animationDelay: "230ms" }}
+        >
+          {profile.taglineSecondary}
         </p>
 
         <div

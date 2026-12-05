@@ -7,10 +7,10 @@ export function Skills() {
     <section id="skills" className="border-line border-t">
       <div className="mx-auto max-w-6xl px-6 py-24">
         <Reveal>
-          <SectionHeading eyebrow="03 / Skills" title="Skills" />
+          <SectionHeading eyebrow="04 / Skills" title="Skills" />
         </Reveal>
 
-        <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
+        <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
           {skillGroups.map((group, i) => (
             <Reveal key={group.group} delayMs={i * 60}>
               <div className="border-line bg-surface hover:border-accent/60 h-full rounded-lg border p-6 transition-colors hover:shadow-[0_0_30px_-12px_var(--accent-glow)]">

@@ -3,20 +3,15 @@ import { Badge } from "@/components/ui/Badge";
 import { Reveal } from "@/components/ui/Reveal";
 import { projects } from "@/content/projects";
 
-/**
- * Per-project source links are intentionally not rendered: every `repoUrl` in
- * src/content/projects.ts is still the GitHub profile placeholder. Render a
- * "View source" link here once each project has its real repository URL.
- */
 export function Projects() {
   return (
     <section id="projects" className="border-line bg-surface/40 border-t">
       <div className="mx-auto max-w-6xl px-6 py-24">
         <Reveal>
           <SectionHeading
-            eyebrow="04 / Projects"
+            eyebrow="03 / Projects"
             title="Projects"
-            description="Independent data projects from my resume."
+            description="Selected projects from my CV."
           />
         </Reveal>
 

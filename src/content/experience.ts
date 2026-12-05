@@ -10,24 +10,24 @@ export const experience: ExperienceEntry[] = [
   {
     company: "GoMechanic",
     role: "MIS Executive",
-    period: "Aug 2025 -- Present",
+    period: "Aug 2025 – Present",
     location: "Gurugram, India",
     highlights: [
-      "Automated 5+ recurring MIS reports using Python (Pandas, NumPy, OpenPyXL, XlsxWriter) and Advanced Excel, reducing manual reporting effort by 30–40% for the operations team.",
-      "Managed user access and operational data records for 200+ service partners and internal users, maintaining high data accuracy across operational systems.",
-      "Supported workshop mapping and service buddy allocation by analyzing operational datasets, enabling accurate resource planning across partner garages.",
-      "Prepared operational reports and performance summaries to support daily monitoring, MIS reporting, and business decision-making.",
-      "Collaborated with cross-functional teams to identify and resolve data discrepancies, reducing reporting errors and improving data integrity.",
+      "Prepared and maintained daily/MTD operational MIS reports covering CR-wise conversion, category-wise performance, collections, receivables and lead tracking.",
+      "Monitored CR performance, open orders and operational KPIs, identifying pending cases, performance gaps and operational exceptions for management review.",
+      "Automated 5+ recurring daily and weekly MIS reports using Python and Advanced Excel, reducing manual reporting effort by 30–40%.",
+      "Developed an attendance automation workflow using Advanced Excel to streamline workforce management, support manpower planning and KPI tracking, and reduce month-end attendance discrepancies across 150+ employee records.",
+      "Coordinated with service leads and operations teams to validate data, resolve reporting discrepancies, monitor order closures and ensure timely operational follow-ups.",
     ],
   },
   {
     company: "CoretechInfo",
-    role: "Junior Developer – Intern",
-    period: "May 2025 -- Aug 2025",
+    role: "Junior Developer Intern",
+    period: "May 2025 – Aug 2025",
     location: "Rohini, India",
     highlights: [
-      "Developed and deployed responsive web features using HTML, CSS, and Laravel for 3 live client projects, including a streaming platform and college website.",
-      "Contributed to an inventory management CRM module, gaining practical exposure to backend systems, data workflows, and application development.",
+      "Developed responsive web pages and features using HTML, CSS and Laravel across 3 client projects, contributing to frontend interfaces and backend functionality.",
+      "Implemented backend data-handling and validation logic for an inventory management CRM module, improving data integrity and record consistency.",
     ],
   },
 ];
@@ -44,20 +44,32 @@ export const education: EducationEntry[] = [
   {
     institution: "Indira Gandhi National Open University (IGNOU)",
     credential: "MBA – Financial Management",
-    period: "In Progress",
+    period: "Pursuing",
     location: "India",
+    detail: "Focus areas: Financial Management, Business Operations and Managerial Decision-Making.",
   },
   {
-    institution: "University of Delhi (School of Open Learning)",
+    institution: "University of Delhi – School of Open Learning",
     credential: "Bachelor of Commerce (B.Com)",
-    period: "2022 -- 2025",
+    period: "2022 – 2025",
     location: "New Delhi, India",
+    detail: "Academic foundation in Accounting, Finance, Business Management and Commerce.",
   },
 ];
 
-export const certifications = [
-  "Data Science & Analytics Program -- Madrid Software",
-  "Data Analysis with Python -- IBM",
-  "SQL & Databases -- IBM",
-  "Machine Learning with Python -- IBM",
-] as const;
+export type Certification = {
+  name: string;
+  issuer: string;
+  period: string;
+  detail: string;
+};
+
+export const certifications: Certification[] = [
+  {
+    name: "Data Science & Analytics Program",
+    issuer: "Madrid Software",
+    period: "2024 – 2025",
+    detail:
+      "Training covered Python, SQL, EDA, Machine Learning, Business Intelligence, Tableau and Advanced Excel.",
+  },
+];
