@@ -24,6 +24,7 @@ export function About() {
         <div className="grid gap-12 lg:grid-cols-[1.5fr_1fr]">
           <Reveal delayMs={80}>
             <p className="text-fg text-xl leading-relaxed sm:text-2xl">{profile.summary}</p>
+            <p className="text-fg-muted mt-6 text-base sm:text-lg">{profile.webNote}</p>
           </Reveal>
           <Reveal delayMs={160}>
             <dl className="divide-line border-line divide-y rounded-lg border">

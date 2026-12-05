@@ -31,18 +31,6 @@ export function Hero() {
         >
           {profile.title}
         </p>
-        <p
-          className="fade-up text-fg mt-6 max-w-2xl text-base sm:text-lg"
-          style={{ animationDelay: "200ms" }}
-        >
-          {profile.tagline}
-        </p>
-        <p
-          className="fade-up text-fg-muted mt-4 max-w-2xl text-sm sm:text-base"
-          style={{ animationDelay: "230ms" }}
-        >
-          {profile.taglineSecondary}
-        </p>
 
         <div
           className="fade-up mt-9 flex flex-wrap items-center gap-4"
