@@ -77,7 +77,7 @@ Configure:
 ``` env
 RESEND_API_KEY=
 CONTACT_EMAIL_TO=
-NEXT_PUBLIC_SITE_URL=
+NEXT_PUBLIC_SITE_URL=https://zulfiqaransari.vercel.app
 ```
 
 ------------------------------------------------------------------------
